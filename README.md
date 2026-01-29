@@ -1,5 +1,5 @@
 
-# minGPT
+# minGPT Merge conflict
 
 ![mingpt](mingpt.jpg)
 
