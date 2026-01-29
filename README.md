@@ -1,5 +1,5 @@
 
-# minGPT Merge conflict (main)
+# minGPT Merge conflict. Post-merge tweak
 
 ![mingpt](mingpt.jpg)
 
